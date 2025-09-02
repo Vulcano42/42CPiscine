@@ -2,13 +2,14 @@
 #include <stdio.h>
 
 
-ft_print (char c, char d, char e, char f)
+void ft_print (char c, char d, char e, char f)
+	
 
 {
-	write(1,&,c);
-	write(1,&,d);
-	write(1,&,e);
-	write(1,&,f);
+	write(1,&c,1);
+	write(1,&d,1);
+	write(1,&e,1);
+	write(1,&f,1);
 }
 
 
@@ -32,9 +33,9 @@ void ft_print_comb2(void)
 			{
 				d++;
 				if(d = '9')
-					ft_print(f,e,d,c,);
-						write(',');
-						write(' ');
+					ft_print(f,e,d,c);
+						write(",");
+						write(" ");
 			}
 		}
 	}
